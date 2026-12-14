@@ -93,6 +93,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 | [`docs/`](docs/) | Hướng dẫn từng trạm, bốn bài để chọn, số tháng đầu (Khối 2) |
 | [`scripts/`](scripts/) | `tom_tat.py` in tóm tắt dashboard của bạn; `kiem_nop_bai.py` tự kiểm trước khi nộp |
 | [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng |
+| [RULES.md](RULES.md) | Quy định làm bài và dùng AI |
 
 ## 1. Thông tin người nộp
 
@@ -117,3 +118,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 - Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
 - Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
 - Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+
+## Góp ý bài lab (30 giây)
+
+Chia sẻ phần hướng dẫn còn khó hiểu qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform?usp=publish-editor). Chọn **Track 1**, rồi **L3 · Day27**.
